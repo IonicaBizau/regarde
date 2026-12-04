@@ -1,6 +1,6 @@
 {
   "name": "regarde",
-  "version": "1.2.11",
+  "version": "1.2.12",
   "description": "A tiny tool and library to watch commands.",
   "main": "lib/index.js",
   "bin": {
